@@ -4,4 +4,5 @@
 - `make:migration`でマイグレーション作成
 - `create_links_table`多分テーブル名
 - >作成するときは事実上、テーブルを作成するので--create=オプションを使う。
+- 公式ドキュメント:[Laravel 5.7 データベース：マイグレーション](https://readouble.com/laravel/5.7/ja/migrations.html)
 

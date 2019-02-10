@@ -1,0 +1,1 @@
+- [MySQLに接続するユーザー名とパスワードの指定](https://www.dbonline.jp/mysql/connect/index3.html)
